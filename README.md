@@ -4,7 +4,7 @@ A calm dark ritual puzzle game and The Wayfarer's Road story game, by Anthony W.
 
 **Free to play, not for sale.**
 
-Created and directed by Anthony W. Ford, Jr. (Tony Ford). Lyrics, story and music styles by Anthony W. Ford, Jr. (Tony Ford). Images, art and designs by Tony Ford's AI Team. © Anthony W. Ford, Jr. (Tony Ford).
+By Anthony W. Ford, Jr. (Tony Ford) & AI Team. © Anthony W. Ford, Jr. (Tony Ford).
 
 Every path has a purpose. Every seed has a consequence.
 
@@ -108,7 +108,7 @@ The game is meant to be played sideways (landscape), and it hides the system bar
 
 The full licence is in [LICENSE.txt](LICENSE.txt).
 
-Created and directed by Anthony W. Ford, Jr. (Tony Ford). Lyrics, story and music styles by Anthony W. Ford, Jr. (Tony Ford). Images, art and designs by Tony Ford's AI Team. © Anthony W. Ford, Jr. (Tony Ford).
+By Anthony W. Ford, Jr. (Tony Ford) & AI Team. © Anthony W. Ford, Jr. (Tony Ford).
 
 Art: Free to use and share, but may not be modified or sold.
 
