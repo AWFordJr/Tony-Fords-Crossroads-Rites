@@ -100,7 +100,7 @@ Progress is saved in:
 
 F11 toggles fullscreen. If you run the program as root, it starts with the sandbox off so it can open at all.
 
-**Android.** Open `Tony-Fords-Crossroads-Rites-v4-Android.apk` on your phone. The app is signed, but not through the Play Store, so your phone will ask you to allow installing unknown apps (often under Settings, for the app you use to open the APK — Files, Chrome, and so on). That warning is expected.
+**Android.** Open `Tony-Fords-Crossroads-Rites-v4-Android.apk` on your phone. The app is signed, but not through the Play Store, so your phone will ask you to allow installing unknown apps (often under Settings, for the app you use to open the APK — Files, Chrome, and so on). That warning is expected. [**Here is a step-by-step guide with pictures.**](https://github.com/AWFordJr/Tony-Fords-Free-Guides/tree/main/Install-Android-Apps)
 
 The game is meant to be played sideways (landscape), and it hides the system bars. Minimum Android version: 5.1.
 
